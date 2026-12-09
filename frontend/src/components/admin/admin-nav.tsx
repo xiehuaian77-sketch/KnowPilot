@@ -4,7 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   Activity,
-  CreditCard,
+  Cpu,
+  Database,
   LayoutDashboard,
   MessageSquare,
   Star,
@@ -27,7 +28,8 @@ const ITEMS: NavItem[] = [
   { label: "Users", href: ROUTES.ADMIN_USERS, icon: Users },
   { label: "Conversations", href: ROUTES.ADMIN_CONVERSATIONS, icon: MessageSquare },
   { label: "Ratings", href: ROUTES.ADMIN_RATINGS, icon: Star },
-  { label: "Stripe events", href: ROUTES.ADMIN_STRIPE_EVENTS, icon: CreditCard },
+  { label: "Knowledge bases", href: ROUTES.ADMIN_KNOWLEDGE, icon: Database },
+  { label: "Model config", href: ROUTES.ADMIN_MODELS, icon: Cpu },
   { label: "System health", href: ROUTES.ADMIN_SYSTEM, icon: Activity },
 ];
 

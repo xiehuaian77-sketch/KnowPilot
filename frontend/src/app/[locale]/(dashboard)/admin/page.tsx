@@ -5,7 +5,9 @@ import { useQuery } from "@tanstack/react-query";
 import {
   Activity,
   ArrowUpRight,
+  Cpu,
   CreditCard,
+  Database,
   MessageSquare,
   RefreshCw,
   Star,
@@ -131,7 +133,7 @@ export default function AdminOverviewPage() {
       )}
 
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        <QuickLink href={ROUTES.ADMIN_USERS} icon={Users} title="Manage users" description="Search, suspend, impersonate" />
+        <QuickLink href={ROUTES.ADMIN_USERS} icon={Users} title="Manage users" description="Search, suspend, inspect accounts" />
         <QuickLink
           href={ROUTES.ADMIN_CONVERSATIONS}
           icon={MessageSquare}
@@ -139,12 +141,18 @@ export default function AdminOverviewPage() {
           description="All conversations across users"
         />
         <QuickLink
-          href={ROUTES.ADMIN_STRIPE_EVENTS}
-          icon={CreditCard}
-          title="Stripe events"
-          description="Replay webhooks, debug billing"
+          href={ROUTES.ADMIN_KNOWLEDGE}
+          icon={Database}
+          title="Knowledge bases"
+          description="Collections used for retrieval"
         />
-        <QuickLink href={ROUTES.ADMIN_SYSTEM} icon={Activity} title="System health" description="Per-service status & uptime" />
+        <QuickLink
+          href={ROUTES.ADMIN_MODELS}
+          icon={Cpu}
+          title="Model config"
+          description="OpenAI-compatible endpoint and embeddings"
+        />
+        <QuickLink href={ROUTES.ADMIN_SYSTEM} icon={Activity} title="System health" description="Per-service status" />
         <QuickLink href={ROUTES.ADMIN_RATINGS} icon={Star} title="Response ratings" description="Quality signals from users" />
       </section>
 

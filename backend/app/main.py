@@ -42,6 +42,9 @@ async def lifespan(app: FastAPI) -> AsyncGenerator[LifespanState, None]:
     Resources yielded here are available via request.state in route handlers.
     See: https://asgi.readthedocs.io/en/latest/specs/lifespan.html#lifespan-state
     """
+    from app.core.runtime_config import apply_runtime_overrides
+
+    apply_runtime_overrides()
     state: LifespanState = {}
     redis_client = RedisClient()
     await redis_client.connect()
@@ -119,18 +122,16 @@ def create_app() -> FastAPI:
 
     app = FastAPI(
         title=settings.PROJECT_NAME,
-        summary="FastAPI application",
+        summary="基于 RAG 与 AI Agent 的智能知识库问答",
         description="""
-A FastAPI project
+KnowPilot — personal knowledge-base Q&A with RAG, citations, and an admin console.
 
 ## Features
-- **Authentication**: JWT-based authentication with refresh tokens
-- **API Key**: Header-based API key authentication
-- **Database**: Async database operations
-- **Redis**: Caching and session storage
-- **Rate Limiting**: Request rate limiting per client
-- **AI Agent**: PydanticAI-powered conversational assistant
-- **RAG**: Retrieval Augmented Generation with Milvus and LangChain
+- **Authentication**: JWT login, sessions, and an env-seeded administrator
+- **Knowledge bases**: upload, parse, chunk, and embed documents (pgvector)
+- **AI Agent**: Pydantic AI tool calling, including retrieval and optional web search
+- **Citations**: answers point back at the retrieved passages
+- **Admin**: users, knowledge bases, conversations, and model configuration
 
 ## Documentation
 
@@ -143,8 +144,7 @@ A FastAPI project
         redoc_url=redoc_url,
         openapi_tags=openapi_tags,
         contact={
-            "name": "Your Name",
-            "email": "your@email.com",
+            "name": "Huai An Xie",
         },
         license_info={
             "name": "MIT",

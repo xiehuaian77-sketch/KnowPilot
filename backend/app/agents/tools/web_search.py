@@ -53,6 +53,12 @@ async def web_search(
         payload). Use the titles/URLs to cite sources in your answer; do not
         repeat the raw JSON back to the user.
     """
+    if not settings.TAVILY_API_KEY:
+        return (
+            "Web search is not configured. Set TAVILY_API_KEY to enable it, "
+            "or set WEB_SEARCH_ENABLED=true to use keyless DuckDuckGo search."
+        )
+
     try:
         from tavily import AsyncTavilyClient
     except ImportError:

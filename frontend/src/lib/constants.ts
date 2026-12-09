@@ -1,5 +1,6 @@
-export const APP_NAME = "knowpilot";
-export const APP_DESCRIPTION = "A FastAPI project";
+export const APP_NAME = "KnowPilot";
+export const APP_DESCRIPTION =
+  "基于 RAG 与 AI Agent 的智能知识库问答平台，支持文档管理、引用溯源、工具调用与后台管理。";
 
 export const API_ROUTES = {
   LOGIN: "/auth/login",
@@ -31,7 +32,8 @@ export const ROUTES = {
   ADMIN_USERS: "/admin/users",
   ADMIN_CONVERSATIONS: "/admin/conversations",
   ADMIN_RATINGS: "/admin/ratings",
-  ADMIN_STRIPE_EVENTS: "/admin/stripe-events",
+  ADMIN_KNOWLEDGE: "/admin/knowledge",
+  ADMIN_MODELS: "/admin/models",
   ADMIN_SYSTEM: "/admin/system",
   ORGS: "/orgs",
   ORGS_CREATE: "/orgs?create=1",

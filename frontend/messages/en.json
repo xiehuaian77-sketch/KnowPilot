@@ -74,7 +74,8 @@
     "responseRatings": "Response ratings",
     "allConversations": "All conversations",
     "settingsSection": "Settings",
-    "billingSection": "Billing"
+    "billingSection": "Billing",
+    "models": "Models"
   },
   "auth": {
     "login": "Login",
@@ -137,7 +138,9 @@
       "errorInvalid": "Magic link is invalid or has expired.",
       "signInWithPassword": "Sign in with password",
       "requestNewLink": "Request a new link"
-    }
+    },
+    "signInHeading": "Sign in to your workspace.",
+    "registerHeading": "Create your account."
   },
   "profile": {
     "title": "Profile",
@@ -234,7 +237,20 @@
     "user": "User",
     "actions": "Actions",
     "viewConversation": "View conversation",
-    "accessDenied": "Access denied"
+    "accessDenied": "Access denied",
+    "overview": "Overview",
+    "knowledge": "Knowledge bases",
+    "models": "Model config",
+    "system": "System",
+    "layoutTitle": "Administration",
+    "layoutDesc": "Users, knowledge bases, conversations, model settings, and system health.",
+    "modelTitle": "Model configuration",
+    "modelDesc": "Point KnowPilot at OpenAI or any OpenAI-compatible endpoint such as Ollama or vLLM. API keys stay in the environment.",
+    "modelSaved": "Model settings saved. Embedding changes apply after a restart.",
+    "kbTitle": "Knowledge bases",
+    "kbDesc": "Collections available to retrieval. Manage documents from the knowledge page.",
+    "kbEmpty": "No knowledge bases yet.",
+    "openKb": "Open knowledge page"
   },
   "errors": {
     "generic": "Something went wrong",
@@ -1013,5 +1029,20 @@
         }
       ]
     }
+  },
+  "home": {
+    "eyebrow": "Knowledge workspace",
+    "title": "Ask your documents, with sources.",
+    "subtitle": "KnowPilot is a personal knowledge base: upload documents, chat with citations, and let an AI agent search your library or the web.",
+    "enter": "Open the app",
+    "login": "Sign in",
+    "register": "Create account",
+    "featuresTitle": "What you can do",
+    "featureKb": "Knowledge bases",
+    "featureKbDesc": "Upload PDF, Word, Markdown, or text. Files are parsed, chunked, and embedded.",
+    "featureChat": "Cited answers",
+    "featureChatDesc": "Chat with an agent that retrieves passages and shows where they came from.",
+    "featureAdmin": "Admin console",
+    "featureAdminDesc": "Manage users, knowledge bases, conversations, and the model endpoint."
   }
 }

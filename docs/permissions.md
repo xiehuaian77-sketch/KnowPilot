@@ -212,5 +212,5 @@ make user-list       # List all users
 ### Via Quickstart
 
 ```bash
-make quickstart      # Creates admin@example.com / admin123 automatically
+make quickstart      # Then `make seed` creates the admin from ADMIN_EMAIL / ADMIN_PASSWORD
 ```

@@ -88,19 +88,32 @@ EMBEDDING_DIMENSIONS: dict[str, int] = {
     "bge-small-en-v1.5": 384,
     "bge-base-en-v1.5": 768,
     "bge-large-en-v1.5": 1024,
+    # Common local / Ollama embedding models.
+    "nomic-embed-text": 768,
+    "mxbai-embed-large": 1024,
+    "snowflake-arctic-embed": 1024,
+    "bge-m3": 1024,
 }
 
 
 class EmbeddingsConfig(BaseModel):
-    """Embeddings configuration. Dimension is auto-derived from model name."""
+    """Embeddings configuration. Dimension is auto-derived from model name.
 
-    model: str = "text-embedding-3-large"
-    dim: int = 3072
+    Pass ``dim`` to override the map (required for models that are not listed).
+    """
+
+    model: str = "text-embedding-3-small"
+    dim: int | None = None
 
     @model_validator(mode="after")
     def set_dim_from_model(self) -> "EmbeddingsConfig":
-        if self.model in EMBEDDING_DIMENSIONS:
-            self.dim = EMBEDDING_DIMENSIONS[self.model]
+        if self.dim is None:
+            known = EMBEDDING_DIMENSIONS.get(self.model)
+            if known is None:
+                raise ValueError(
+                    f"Unknown embedding model {self.model!r}. Set EMBEDDING_DIM to its vector size."
+                )
+            self.dim = known
         return self
 
 

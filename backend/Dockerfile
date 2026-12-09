@@ -39,16 +39,20 @@ COPY --from=builder /app /app
 # Add venv to path
 ENV PATH="/app/.venv/bin:$PATH"
 
+COPY scripts/docker-entrypoint.sh /entrypoint.sh
+
 # Create non-root user and writable directories
 RUN adduser --disabled-password --gecos "" appuser && \
     mkdir -p /app/media /app/data /app/chroma_data /app/models_cache && \
+    chmod +x /entrypoint.sh && \
     chown -R appuser:appuser /app
 USER appuser
 
 EXPOSE 8000
 
 # Health check
-HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
+HEALTHCHECK --interval=30s --timeout=10s --start-period=40s --retries=3 \
     CMD python -c "import httpx; httpx.get('http://localhost:8000/api/v1/health')" || exit 1
 
-CMD ["python", "-m", "cli.commands", "server", "run", "--host", "0.0.0.0", "--port", "8000"]
+ENTRYPOINT ["/entrypoint.sh"]
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--ws", "websockets-sansio"]

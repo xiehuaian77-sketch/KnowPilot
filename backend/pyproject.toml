@@ -1,11 +1,11 @@
 [project]
 name = "knowpilot"
 version = "0.1.0"
-description = "A FastAPI project"
+description = "KnowPilot — RAG and AI agent knowledge base"
 requires-python = ">=3.12"
 license = { text = "MIT" }
 authors = [
-    { name = "Your Name", email = "your@email.com" },
+    { name = "Huai An Xie" },
 ]
 
 dependencies = [

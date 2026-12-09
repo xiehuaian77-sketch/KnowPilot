@@ -16,10 +16,10 @@ import { defaultLocale, locales } from "@/i18n";
 export const SITE = {
   name: APP_NAME,
   /** Tagline used in title templates + OG defaults. */
-  tagline: "AI assistant for modern teams",
+  tagline: "智能知识库问答",
   /** One-paragraph default description (≤160 chars for SERP truncation). */
   description:
-    "Plug in your docs, your tools, and your data. Ask anything — get answers grounded in everything your team has ever shipped.",
+    "基于 RAG 与 AI Agent 的知识库问答：上传文档、带来源的回答、工具调用与后台管理。",
   /** Canonical absolute origin. NO trailing slash. */
   url:
     (process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") as string | undefined) ??
@@ -37,7 +37,7 @@ export const SITE = {
     "team productivity",
     "knowledge base",
     "internal search",
-    "B2B SaaS",
+    "知识库",
   ],
   /** Locale defaults — pulls from your i18n config. */
   defaultLocale,
@@ -46,8 +46,8 @@ export const SITE = {
 
 /** Map our locale codes → BCP-47 / Open Graph locale strings. */
 export const OG_LOCALE: Record<(typeof locales)[number], string> = {
+  zh: "zh_CN",
   en: "en_US",
-  pl: "pl_PL",
 };
 
 interface PageMetaInput {

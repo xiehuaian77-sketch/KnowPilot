@@ -50,7 +50,7 @@ services:
 
 
   db:
-    image: postgres:16-alpine
+    image: pgvector/pgvector:pg16
     container_name: knowpilot_db
     environment:
       - POSTGRES_USER=${POSTGRES_USER:-postgres}
@@ -141,7 +141,7 @@ services:
 networks:
   backend-internal:
     driver: bridge
-    internal: true
+    # Not internal: the API must reach an OpenAI-compatible endpoint or Ollama.
 
 volumes:
   media_data:

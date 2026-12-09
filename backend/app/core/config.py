@@ -27,7 +27,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    PROJECT_NAME: str = "knowpilot"
+    PROJECT_NAME: str = "KnowPilot"
     API_V1_STR: str = "/api/v1"
     DEBUG: bool = False
     DB_ECHO: bool = (
@@ -130,11 +130,16 @@ class Settings(BaseSettings):
 
     RATE_LIMIT_REQUESTS: int = 100
     RATE_LIMIT_PERIOD: int = 60  # seconds
-    # Any OpenAI-compatible gateway or server, e.g. https://gateway.example.com/v1
-    # or http://localhost:8000/v1. The key is optional: local servers check none.
+    # Initial admin is created from these env vars. There is no built-in
+    # admin@example.com / admin123 account. Leave blank to skip seeding.
+    ADMIN_EMAIL: str = ""
+    ADMIN_PASSWORD: str = ""
+
+    # Any OpenAI-compatible gateway or server, e.g. https://api.openai.com/v1
+    # or http://host.docker.internal:11434/v1 (Ollama). The key is optional.
     OPENAI_COMPATIBLE_BASE_URL: str = ""
     OPENAI_COMPATIBLE_API_KEY: str = ""
-    # The model as your endpoint names it - required.
+    # The model as your endpoint names it - required to chat.
     AI_MODEL: str = ""
     AI_TEMPERATURE: float = 0.7
     AI_THINKING_ENABLED: bool = False
@@ -144,9 +149,15 @@ class Settings(BaseSettings):
     AI_FRAMEWORK: str = "pydantic_ai"
     LLM_PROVIDER: str = "openai_compatible"
 
+    # Optional web search. Off unless you opt in.
+    # WEB_SEARCH_ENABLED uses DuckDuckGo (no API key). TAVILY_API_KEY switches
+    # the agent to the Tavily tool instead. Never commit a real key.
+    WEB_SEARCH_ENABLED: bool = False
     TAVILY_API_KEY: str = ""
-    # Vector Database (pgvector) — uses existing PostgreSQL
-    EMBEDDING_MODEL: str = "text-embedding-3-large"
+    # Vector Database (pgvector) — uses existing PostgreSQL.
+    # EMBEDDING_DIM overrides the built-in map (required for unknown models).
+    EMBEDDING_MODEL: str = "text-embedding-3-small"
+    EMBEDDING_DIM: int = 0
 
     RAG_CHUNK_SIZE: int = 512
     RAG_CHUNK_OVERLAP: int = 50
@@ -189,7 +200,10 @@ class Settings(BaseSettings):
             chunking_strategy=self.RAG_CHUNKING_STRATEGY,
             enable_hybrid_search=self.RAG_HYBRID_SEARCH,
             enable_ocr=self.RAG_ENABLE_OCR,
-            embeddings_config=EmbeddingsConfig(model=self.EMBEDDING_MODEL),
+            embeddings_config=EmbeddingsConfig(
+                model=self.EMBEDDING_MODEL,
+                dim=self.EMBEDDING_DIM or None,
+            ),
             document_parser=DocumentParser(),
             pdf_parser=pdf_parser,
         )

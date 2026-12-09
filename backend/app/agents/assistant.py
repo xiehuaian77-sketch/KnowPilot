@@ -76,9 +76,10 @@ class AssistantAgent:
         capabilities: list[Any] = [ReinjectSystemPrompt()]
         if self.thinking_effort:
             capabilities.append(Thinking(effort=self.thinking_effort))  # ty: ignore[invalid-argument-type]
-        # Local DuckDuckGo / fetch (the installed extras) — works uniformly across
-        # all providers, unlike provider-native web search.
-        capabilities.append(WebSearch(native=False, local="duckduckgo"))
+        # Optional web search. DuckDuckGo needs no key; a Tavily key uses the
+        # explicit tool registered below instead of this capability.
+        if settings.WEB_SEARCH_ENABLED and not settings.TAVILY_API_KEY:
+            capabilities.append(WebSearch(native=False, local="duckduckgo"))
 
         # The unified ``Thinking()`` capability enables reasoning, but for the
         # OpenAI Responses API it sets only the effort — not the *summary*
@@ -161,6 +162,20 @@ class AssistantAgent:
             payload = [q.model_dump() for q in questions[:MAX_QUESTIONS]]
             answers = await ctx.deps.ask_user(payload)
             return format_answers(payload, answers)
+
+        if settings.TAVILY_API_KEY:
+
+            @agent.tool_plain
+            async def search_web(query: str, max_results: int = 5) -> str:
+                """Search the public web. Only available when TAVILY_API_KEY is set.
+
+                Args:
+                    query: Search query.
+                    max_results: Maximum hits to return (1-10).
+                """
+                from app.agents.tools.web_search import web_search
+
+                return await web_search(query, max_results=max_results)
 
     @staticmethod
     def _build_model_history(

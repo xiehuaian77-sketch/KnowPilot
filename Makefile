@@ -46,21 +46,13 @@ dev:
 	@echo ""
 	@echo "First time? Run 'make seed' to create the default admin user."
 
-# === First-time setup: seed default admin user (one-shot) ===
-# Skipped when admin@example.com already exists. Safe to run again — exits
-# clean either way. Replace email/password before deploying anywhere real.
+# === First-time setup: seed admin from the environment (one-shot) ===
+# Reads ADMIN_EMAIL and ADMIN_PASSWORD from the backend container environment
+# (backend/.env). There is no built-in admin@example.com / admin123 account.
 seed:
-	@echo "▶ Seeding admin user (admin@example.com / admin123)…"
-	@if docker compose -f docker-compose.dev.yml exec -T app \
-		knowpilot user list 2>/dev/null \
-		| grep -q "admin@example.com"; then \
-		echo "  (admin@example.com already exists — nothing to do)"; \
-	else \
-		docker compose -f docker-compose.dev.yml exec -T app \
-			knowpilot user create \
-				--email admin@example.com --password admin123 --superuser \
-		&& echo "  ✅ Admin created. Login at http://localhost:8000/admin"; \
-	fi
+	@echo "▶ Seeding admin from ADMIN_EMAIL / ADMIN_PASSWORD…"
+	@echo "  Change the placeholder password before sharing this instance."
+	docker compose -f docker-compose.dev.yml exec -T app python -m app.core.bootstrap
 
 # Convenience: bootstrap a fresh checkout end-to-end.
 bootstrap: dev seed
@@ -324,7 +316,7 @@ help:
 	@echo ""
 	@echo "Day-to-day dev:"
 	@echo "  make dev            Build + start dev stack + apply migrations (idempotent)"
-	@echo "  make seed           One-shot admin seed (admin@example.com / admin123)"
+	@echo "  make seed           One-shot admin seed from ADMIN_EMAIL / ADMIN_PASSWORD"
 	@echo "  make dev-down       Stop dev stack"
 	@echo "  make dev-logs       Tail dev container logs"
 	@echo "  make dev-rebuild    Force-rebuild backend image"

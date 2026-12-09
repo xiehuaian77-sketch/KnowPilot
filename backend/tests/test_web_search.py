@@ -11,6 +11,14 @@ from app.agents.tools.web_search import (
     parse_web_search,
     web_search,
 )
+from app.core.config import settings
+
+
+@pytest.fixture(autouse=True)
+def _tavily_key(monkeypatch: pytest.MonkeyPatch):
+    """The tool refuses to call Tavily until a key is configured."""
+    monkeypatch.setattr(settings, "TAVILY_API_KEY", "test-key")
+
 
 _FAKE_RESPONSE = {
     "results": [
@@ -34,6 +42,13 @@ def _patched_tavily(response: dict) -> MagicMock:
 
 
 class TestWebSearch:
+    @pytest.mark.anyio
+    async def test_missing_key_does_not_call_provider(self, monkeypatch):
+        monkeypatch.setattr(settings, "TAVILY_API_KEY", "")
+        result = await web_search("offline question")
+        assert "not configured" in result.lower()
+        assert parse_web_search(result) is None
+
     @pytest.mark.anyio
     async def test_returns_structured_json(self):
         with patch.dict(sys.modules, {"tavily": _patched_tavily(_FAKE_RESPONSE)}):
