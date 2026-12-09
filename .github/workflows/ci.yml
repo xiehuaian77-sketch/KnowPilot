@@ -123,8 +123,11 @@ jobs:
           NEXT_PUBLIC_SITE_URL: http://localhost:3000
           NEXT_PUBLIC_RAG_ENABLED: "true"
 
-      - name: Install Playwright browsers
-        run: bunx playwright install --with-deps
+      - name: Install Playwright browser
+        # Chromium only. `--with-deps` runs apt and can sit forever on the
+        # Ubuntu 26.04 runner waiting for an interactive prompt.
+        run: bunx playwright install chromium
+        timeout-minutes: 10
         working-directory: frontend
 
       - name: Run E2E tests
