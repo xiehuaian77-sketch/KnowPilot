@@ -261,49 +261,49 @@
     "networkError": "网络错误，请检查连接。"
   },
   "organizations": {
-    "title": "Organizations",
-    "description": "Manage your organizations and switch between them.",
-    "newOrg": "New organization",
-    "personal": "Personal",
-    "manage": "Manage",
-    "switchTo": "Switch to",
-    "noOrgs": "No organizations yet",
-    "createFirst": "Create your first organization",
-    "createTitle": "Create organization",
-    "nameLabel": "Organization name",
-    "namePlaceholder": "My Team",
-    "creating": "Creating...",
-    "created": "Organization created",
-    "updated": "Organization updated",
-    "deleted": "Organization deleted",
-    "failedLoad": "Failed to load organizations",
-    "failedCreate": "Failed to create organization"
+    "title": "组织",
+    "description": "管理组织，并在它们之间切换。",
+    "newOrg": "新建组织",
+    "personal": "个人",
+    "manage": "管理",
+    "switchTo": "切换到",
+    "noOrgs": "还没有组织",
+    "createFirst": "创建第一个组织",
+    "createTitle": "创建组织",
+    "nameLabel": "组织名称",
+    "namePlaceholder": "我的团队",
+    "creating": "正在创建…",
+    "created": "组织已创建",
+    "updated": "组织已更新",
+    "deleted": "组织已删除",
+    "failedLoad": "加载组织失败",
+    "failedCreate": "创建组织失败"
   },
   "members": {
-    "title": "Members",
-    "invite": "Invite",
-    "inviteTitle": "Invite member",
-    "emailLabel": "Email address",
+    "title": "成员",
+    "invite": "邀请",
+    "inviteTitle": "邀请成员",
+    "emailLabel": "邮箱地址",
     "emailPlaceholder": "colleague@example.com",
-    "roleLabel": "Role",
-    "roleMember": "Member",
-    "roleAdmin": "Admin",
-    "roleOwner": "Owner",
-    "sending": "Sending...",
-    "sendInvite": "Send invite",
-    "inviteSent": "Invitation sent to {email}",
-    "failedInvite": "Failed to send invitation",
-    "roleUpdated": "Role updated",
-    "failedRole": "Failed to update role",
-    "memberRemoved": "Member removed",
-    "failedRemove": "Failed to remove member",
-    "you": "(you)",
-    "joined": "Joined",
-    "pendingInvitations": "Pending invitations",
-    "pendingDescription": "Invites that haven't been accepted yet",
-    "revoke": "Revoke",
-    "revokeSuccess": "Invitation revoked",
-    "failedRevoke": "Failed to revoke invitation"
+    "roleLabel": "角色",
+    "roleMember": "成员",
+    "roleAdmin": "管理员",
+    "roleOwner": "所有者",
+    "sending": "正在发送…",
+    "sendInvite": "发送邀请",
+    "inviteSent": "邀请已发送给 {email}",
+    "failedInvite": "发送邀请失败",
+    "roleUpdated": "角色已更新",
+    "failedRole": "更新角色失败",
+    "memberRemoved": "成员已移除",
+    "failedRemove": "移除成员失败",
+    "you": "（你）",
+    "joined": "加入时间",
+    "pendingInvitations": "待处理邀请",
+    "pendingDescription": "尚未接受的邀请",
+    "revoke": "撤销",
+    "revokeSuccess": "邀请已撤销",
+    "failedRevoke": "撤销邀请失败"
   },
   "knowledgeBases": {
     "title": "知识库",
@@ -327,31 +327,31 @@
     "failedCreate": "创建知识库失败"
   },
   "billing": {
-    "title": "Billing",
-    "description": "Manage your subscription for {org}.",
-    "subscription": "Billing & Subscription",
-    "subscriptionDesc": "Upgrade to add more seats and unlock features.",
-    "subscriptionDescPaid": "Manage your subscription and billing details.",
-    "seatsUsed": "Seats used",
-    "upgrade": "Upgrade plan",
-    "manageBilling": "Manage billing",
-    "redirecting": "Redirecting...",
-    "successMessage": "Subscription updated successfully!",
-    "tierFree": "Free",
-    "tierSolo": "Solo",
-    "tierTeam": "Team",
-    "tierBusiness": "Business"
+    "title": "账单",
+    "description": "管理 {org} 的订阅。",
+    "subscription": "账单与订阅",
+    "subscriptionDesc": "升级以增加席位并解锁功能。",
+    "subscriptionDescPaid": "管理订阅和账单信息。",
+    "seatsUsed": "已用席位",
+    "upgrade": "升级方案",
+    "manageBilling": "管理账单",
+    "redirecting": "正在跳转…",
+    "successMessage": "订阅已更新。",
+    "tierFree": "免费",
+    "tierSolo": "个人版",
+    "tierTeam": "团队版",
+    "tierBusiness": "商业版"
   },
   "invitations": {
-    "title": "Team invitation",
-    "description": "You've been invited to join an organization.",
-    "accept": "Accept invitation",
-    "accepting": "Joining...",
-    "acceptSuccess": "Joined organization!",
-    "redirecting": "Redirecting to your organizations...",
-    "failedTitle": "Failed to accept invitation",
-    "failedDesc": "The invitation may have expired or already been used.",
-    "goDashboard": "Go to dashboard"
+    "title": "团队邀请",
+    "description": "你被邀请加入一个组织。",
+    "accept": "接受邀请",
+    "accepting": "正在加入…",
+    "acceptSuccess": "已加入组织。",
+    "redirecting": "正在前往你的组织…",
+    "failedTitle": "接受邀请失败",
+    "failedDesc": "邀请可能已过期或已被使用。",
+    "goDashboard": "前往工作台"
   },
   "footer": {
     "copyright": "保留所有权利"
@@ -389,91 +389,91 @@
   },
   "marketing": {
     "nav": {
-      "features": "Features",
-      "howItWorks": "How it works",
-      "pricing": "Pricing",
-      "faq": "FAQ",
-      "blog": "Blog",
-      "changelog": "Changelog",
-      "about": "About",
-      "contact": "Contact",
-      "help": "Help",
-      "community": "Community",
-      "security": "Security",
+      "features": "功能",
+      "howItWorks": "如何工作",
+      "pricing": "价格",
+      "faq": "常见问题",
+      "blog": "博客",
+      "changelog": "更新日志",
+      "about": "关于",
+      "contact": "联系",
+      "help": "帮助",
+      "community": "社区",
+      "security": "安全",
       "getStarted": "开始使用",
       "signIn": "登录",
-      "platform": "Platform",
-      "solutions": "Solutions",
-      "customers": "Customers",
-      "resources": "Resources"
+      "platform": "平台",
+      "solutions": "方案",
+      "customers": "客户",
+      "resources": "资源"
     },
     "menu": {
-      "product": "Product",
-      "solutions": "Solutions",
-      "resources": "Resources",
-      "seePricing": "See pricing",
-      "talkToSales": "Talk to sales",
+      "product": "产品",
+      "solutions": "方案",
+      "resources": "资源",
+      "seePricing": "查看价格",
+      "talkToSales": "联系销售",
       "items": {
         "overview": {
-          "label": "Overview",
-          "desc": "The whole platform at a glance"
+          "label": "概览",
+          "desc": "一览整个平台"
         },
         "howItWorks": {
-          "label": "How it works",
-          "desc": "From sign-up to first answer in minutes"
+          "label": "如何工作",
+          "desc": "从注册到第一次回答，只需几分钟"
         },
         "insights": {
-          "label": "Insights",
-          "desc": "Track usage, answer quality and ROI"
+          "label": "洞察",
+          "desc": "跟踪用量、回答质量和投入产出"
         },
         "changelog": {
-          "label": "Changelog",
-          "desc": "New features, shipped every week"
+          "label": "更新日志",
+          "desc": "每周发布的新功能"
         },
         "support": {
-          "label": "Customer support",
-          "desc": "Resolve tickets faster with grounded answers"
+          "label": "客户支持",
+          "desc": "用有依据的回答更快处理工单"
         },
         "sales": {
-          "label": "Sales teams",
-          "desc": "Surface the right deck, doc and number instantly"
+          "label": "销售团队",
+          "desc": "立刻找到对应的材料、文档和数字"
         },
         "knowledge": {
-          "label": "Internal knowledge",
-          "desc": "One place to ask across every tool"
+          "label": "内部知识",
+          "desc": "在一个地方询问所有工具里的内容"
         },
         "research": {
-          "label": "Research & analysis",
-          "desc": "Summarize, compare and decide with citations"
+          "label": "研究与分析",
+          "desc": "带引用地总结、比较并做决定"
         },
         "help": {
-          "desc": "Guides, tutorials and answers"
+          "desc": "指南、教程和解答"
         },
         "api": {
-          "desc": "Build on our REST API"
+          "desc": "基于 REST API 构建"
         },
         "security": {
-          "desc": "How we keep your data safe"
+          "desc": "我们如何保护你的数据"
         },
         "community": {
-          "desc": "Join the conversation"
+          "desc": "加入讨论"
         },
         "blog": {
-          "desc": "Product news and playbooks"
+          "desc": "产品动态和实践手册"
         }
       }
     },
     "footer": {
-      "tagline": "The AI assistant that knows your work.",
-      "product": "Product",
-      "company": "Company",
-      "resources": "Resources",
-      "helpCenter": "Help center",
-      "apiDocs": "API docs",
-      "terms": "Terms",
-      "privacy": "Privacy",
-      "cookies": "Cookies",
-      "operational": "All systems operational"
+      "tagline": "了解你工作内容的 AI 助手。",
+      "product": "产品",
+      "company": "公司",
+      "resources": "资源",
+      "helpCenter": "帮助中心",
+      "apiDocs": "API 文档",
+      "terms": "条款",
+      "privacy": "隐私",
+      "cookies": "Cookie",
+      "operational": "所有系统运行正常"
     },
     "cookies": {
       "title": "我们使用 Cookie",
@@ -492,540 +492,540 @@
       "functionalDesc": "记住主题和引导状态等偏好。"
     },
     "common": {
-      "lastUpdated": "Last updated {date}",
-      "readPost": "Read post",
-      "read": "Read",
-      "backToBlog": "Back to blog",
-      "keepReading": "Keep reading",
-      "seeAlso": "See also",
-      "minRead": "{count} min read",
-      "needHelp": "Need a custom integration?",
-      "contactUs": "Contact us"
+      "lastUpdated": "最近更新于 {date}",
+      "readPost": "阅读文章",
+      "read": "阅读",
+      "backToBlog": "返回博客",
+      "keepReading": "继续阅读",
+      "seeAlso": "另见",
+      "minRead": "{count} 分钟阅读",
+      "needHelp": "需要定制集成？",
+      "contactUs": "联系我们"
     },
     "legal": {
-      "eyebrow": "Legal",
+      "eyebrow": "法律",
       "terms": {
-        "title": "Terms of Service",
-        "summary": "The legal agreement between you and {appName}. Plain language where we can; precise where we must."
+        "title": "服务条款",
+        "summary": "你与 {appName} 之间的法律协议。能用白话就用白话，必须精确时保持精确。"
       },
       "privacy": {
-        "title": "Privacy Policy",
-        "summary": "What we collect, why, and what you can do about it. We don't train on your data — ever."
+        "title": "隐私政策",
+        "summary": "我们收集什么、为什么收集，以及你可以如何处理。我们不会用你的数据训练模型。"
       },
       "cookies": {
-        "title": "Cookie Policy",
-        "summary": "What we store in your browser, why, and how to opt out."
+        "title": "Cookie 政策",
+        "summary": "我们在浏览器里存了什么、为什么，以及如何拒绝。"
       }
     },
     "about": {
-      "eyebrow": "About",
-      "title": "We build {appName} so other founders don't have to.",
-      "description": "The fastest way to ship a real AI SaaS — auth, billing, RAG, agents, the whole boring stack — without rewiring the same plumbing every time.",
-      "whyTitle": "Why this exists",
-      "why1": "Every AI side-project starts the same way: a beautiful idea, then four weeks of YAML, three decisions about session storage, and one regretful hand-rolled webhook handler.",
-      "why2": "We open-sourced the plumbing — and kept iterating on it across real production apps — so the next person shipping an AI product can start the day on the actual product.",
-      "byTheNumbers": "By the numbers",
-      "stat_apps": "Production apps shipped",
-      "stat_deploy": "Avg time to first deploy",
-      "stat_frameworks": "AI frameworks supported",
-      "stat_license": "License",
-      "valuesEyebrow": "What we believe",
-      "valuesTitle": "Principles, not tasteful platitudes.",
+      "eyebrow": "关于",
+      "title": "我们做 {appName}，是为了让后来的人不必从零搭一遍。",
+      "description": "更快做出真正的 AI 应用：认证、账单、RAG、代理这些重复的部分不用每次重做。",
+      "whyTitle": "为什么会有这个项目",
+      "why1": "很多 AI 项目都从同一个地方开始：一个想法，然后是几周配置、会话存储的取舍，以及一个事后后悔的手写回调。",
+      "why2": "我们把这些基础工作开源，并在真实产品里持续改，让下一个人可以从产品本身开始。",
+      "byTheNumbers": "一些数字",
+      "stat_apps": "已上线的生产应用",
+      "stat_deploy": "首次部署的平均时间",
+      "stat_frameworks": "支持的 AI 框架",
+      "stat_license": "许可证",
+      "valuesEyebrow": "我们相信",
+      "valuesTitle": "原则，而不是漂亮的空话。",
       "values": [
         {
           "key": "shipBoring",
-          "title": "Ship the boring parts",
-          "description": "Auth, billing, observability — wired and tested so you can focus on what makes your product different."
+          "title": "把枯燥的部分先做好",
+          "description": "认证、账单和可观测性已经接好并测过，你可以把时间花在产品本身。"
         },
         {
           "key": "defaults",
-          "title": "Defaults that age well",
-          "description": "We pick conventions that hold up at scale: typed APIs, repository-service split, async everywhere."
+          "title": "经得起时间的默认选择",
+          "description": "我们选择能撑住规模的约定：有类型的 API、仓库与服务分层、全程异步。"
         },
         {
           "key": "openOpinionated",
-          "title": "Open, but opinionated",
-          "description": "MIT-licensed source you can fork freely. Strong defaults so the path of least resistance is also the right one."
+          "title": "开放，但有明确主张",
+          "description": "MIT 许可，可以自由派生。默认选择足够明确，省事的路也是合适的路。"
         },
         {
           "key": "aiTool",
-          "title": "AI as a tool, not a goal",
-          "description": "RAG, agents, streaming — first-class but optional. Build calm products that happen to use AI well."
+          "title": "AI 是工具，不是目的",
+          "description": "RAG、代理和流式输出是一等能力，也可以不用。做出恰当地使用 AI 的产品。"
         }
       ],
-      "teamLabel": "Team",
-      "teamTitle": "Small team. Big surface area.",
+      "teamLabel": "团队版",
+      "teamTitle": "团队不大，覆盖面不小。",
       "team": [
         {
           "initials": "F",
-          "role": "Founders",
-          "line": "Engineering · Product"
+          "role": "创始人",
+          "line": "工程 · 产品"
         },
         {
-          "initials": "OS",
-          "role": "Open source",
-          "line": "Community contributions"
+          "initials": "开源",
+          "role": "开源",
+          "line": "社区贡献"
         },
         {
           "initials": "B",
-          "role": "Beta testers",
-          "line": "Early-access customers"
+          "role": "内测用户",
+          "line": "早期用户"
         }
       ],
-      "quoteLine1": "Build the product.",
-      "quoteLine2": "We'll handle",
-      "quoteLine3": "the boring part.",
+      "quoteLine1": "把产品做出来。",
+      "quoteLine2": "这些交给我们",
+      "quoteLine3": "那些枯燥的部分。",
       "quoteByline": "manifesto",
-      "seePricing": "See pricing",
-      "ctaEyebrow": "Ready?",
-      "ctaTitle": "Try it — no card needed.",
-      "ctaPrimary": "Get started",
-      "ctaSecondary": "Talk to us"
+      "seePricing": "查看价格",
+      "ctaEyebrow": "准备好了吗？",
+      "ctaTitle": "可以直接试，不需要银行卡。",
+      "ctaPrimary": "开始使用",
+      "ctaSecondary": "和我们聊聊"
     },
     "contact": {
-      "eyebrow": "Contact",
-      "title": "Talk to us.",
-      "description": "Sales, support, partnerships, or just to say hi — pick the channel that fits, we'll get back to you.",
-      "channels": "Channels",
-      "sendMessage": "Send us a message",
-      "office": "Office",
-      "officeNote": "Remote-first team. Working hours overlap roughly UTC 08:00–18:00.",
+      "eyebrow": "联系",
+      "title": "和我们聊聊。",
+      "description": "销售、支持、合作，或者只是打个招呼。选一个合适的渠道，我们会回复。",
+      "channels": "渠道",
+      "sendMessage": "给我们留言",
+      "office": "办公",
+      "officeNote": "远程优先。工作时间大约重叠在 UTC 08:00–18:00。",
       "channelsList": [
         {
           "key": "support",
-          "label": "Email support",
-          "description": "We reply within {sla} on weekdays."
+          "label": "邮件支持",
+          "description": "工作日我们会在 {sla} 内回复。"
         },
         {
           "key": "help",
-          "label": "Help center",
-          "value": "FAQs and guides",
-          "description": "Most questions are answered there."
+          "label": "帮助中心",
+          "value": "常见问题与指南",
+          "description": "大部分问题那里都有答案。"
         },
         {
           "key": "discord",
-          "label": "Community Discord",
-          "value": "Async chat with builders",
-          "description": "Fastest way to get unstuck."
+          "label": "社区 Discord",
+          "value": "和其他构建者异步交流",
+          "description": "卡住时最快的求助方式。"
         },
         {
           "key": "github",
-          "label": "GitHub issues",
-          "value": "Bugs, feature requests",
-          "description": "Source code questions."
+          "label": "GitHub 议题",
+          "value": "缺陷和功能请求",
+          "description": "源代码相关的问题。"
         }
       ],
-      "responseSla": "{sla} response SLA",
-      "formNote": "Form tries the backend /api/v1/contact endpoint first. If it's not implemented, it opens your mail client (mailto). Update contact info in",
+      "responseSla": "{sla} 响应时限",
+      "formNote": "表单会先请求后端 /api/v1/contact。如果该接口未实现，会打开邮件客户端。请在此处更新联系信息：",
       "form": {
-        "name": "Name",
-        "email": "Email",
-        "topic": "Topic",
-        "topic_support": "Support",
-        "topic_sales": "Sales",
-        "topic_partnerships": "Partnerships",
-        "topic_press": "Press / other",
-        "message": "Message",
-        "messagePlaceholder": "Tell us a bit about what you're working on…",
-        "send": "Send message",
-        "sending": "Sending…",
-        "sentTitle": "Message sent",
-        "sentBody": "Thanks — we'll get back to you within 24 hours on weekdays.",
-        "fallbackOpened": "Email opened",
-        "fallbackBody": "Your mail client should be drafting a message. If nothing happened, email us directly.",
-        "errorRequired": "Please fill out name, email, and message.",
-        "errorEmail": "Please enter a valid email address.",
-        "policyHint": "We reply within 24 hours on weekdays. By sending this you agree to our",
-        "policy": "privacy policy"
+        "name": "姓名",
+        "email": "邮箱",
+        "topic": "主题",
+        "topic_support": "支持",
+        "topic_sales": "销售",
+        "topic_partnerships": "合作",
+        "topic_press": "媒体 / 其他",
+        "message": "留言",
+        "messagePlaceholder": "简单说说你在做什么…",
+        "send": "发送",
+        "sending": "正在发送…",
+        "sentTitle": "留言已发送",
+        "sentBody": "谢谢。工作日我们会在 24 小时内回复。",
+        "fallbackOpened": "已打开邮件",
+        "fallbackBody": "邮件客户端应该正在起草邮件。如果没有反应，请直接给我们发信。",
+        "errorRequired": "请填写姓名、邮箱和留言。",
+        "errorEmail": "请输入有效的邮箱地址。",
+        "policyHint": "工作日我们会在 24 小时内回复。发送即表示你同意我们的",
+        "policy": "隐私政策"
       }
     },
     "help": {
-      "eyebrow": "Help",
-      "title": "How can we help?",
-      "description": "Browse topics or jump straight to a question. Still stuck? Email support — we reply fast.",
-      "browseLabel": "Browse",
+      "eyebrow": "帮助",
+      "title": "需要什么帮助？",
+      "description": "可以浏览主题，也可以直接看某个问题。还是不行？发邮件给支持，我们会尽快回复。",
+      "browseLabel": "浏览",
       "topics": [
         {
           "id": "getting-started",
           "iconKey": "key",
-          "title": "Getting started",
-          "description": "Sign up, first chat, connect your data."
+          "title": "入门",
+          "description": "注册、第一次对话、接上你的数据。"
         },
         {
           "id": "chat",
           "iconKey": "message",
-          "title": "Chat & agents",
-          "description": "Streaming, tool calls, switching models."
+          "title": "对话与代理",
+          "description": "流式输出、工具调用、切换模型。"
         },
         {
           "id": "kb",
           "iconKey": "book",
-          "title": "Knowledge bases",
-          "description": "Collections, sync sources, search."
+          "title": "知识库",
+          "description": "集合、同步源和搜索。"
         },
         {
           "id": "billing",
           "iconKey": "credit",
-          "title": "Billing",
-          "description": "Plans, credits, invoices, seats."
+          "title": "账单",
+          "description": "方案、额度、发票和席位。"
         },
         {
           "id": "workspace",
           "iconKey": "settings",
-          "title": "Workspace",
-          "description": "Members, invitations, API keys."
+          "title": "工作区",
+          "description": "成员、邀请和 API 密钥。"
         },
         {
           "id": "security",
           "iconKey": "shield",
-          "title": "Security",
-          "description": "Auth, data retention, encryption."
+          "title": "安全",
+          "description": "认证、数据保留和加密。"
         }
       ],
       "faqGroups": [
         {
           "id": "getting-started",
-          "title": "Getting started",
+          "title": "入门",
           "items": [
             {
-              "q": "How do I create my first conversation?",
-              "a": "Sign in, click 'New chat' from the dashboard, then type a prompt. The agent will stream the response, including any tool calls it makes along the way."
+              "q": "如何开始第一次对话？",
+              "a": "登录后在工作台点击「新对话」，再输入问题。代理会流式返回答案，并展示途中的工具调用。"
             },
             {
-              "q": "Can I import data from Google Drive?",
-              "a": "Yes — under Knowledge bases, add a sync source for Google Drive. You'll authenticate via OAuth and pick a folder. Files re-sync on a schedule you choose."
+              "q": "可以从 Google 云端硬盘导入吗？",
+              "a": "可以。在知识库里为 Google 云端硬盘添加同步源，用 OAuth 授权并选择文件夹。文件会按你设定的周期重新同步。"
             },
             {
-              "q": "Which AI model is used by default?",
-              "a": "We default to a sensible cost/quality balance per provider. You can switch models per-conversation from the model picker in the chat input."
+              "q": "默认使用哪个模型？",
+              "a": "我们按服务商选择成本和质量比较均衡的默认模型。你可以在输入框的模型选择器里为每次对话更换。"
             }
           ]
         },
         {
           "id": "chat",
-          "title": "Chat & agents",
+          "title": "对话与代理",
           "items": [
             {
-              "q": "Why does the assistant pause to ask for approval?",
-              "a": "Some tools (write actions, sending messages, web fetches) can be configured to require human approval. You'll see a confirmation panel inline — approve or reject and the agent resumes."
+              "q": "为什么助手会停下来请求确认？",
+              "a": "写入、发消息、抓取网页等工具可以配置为必须人工确认。界面上会出现确认面板，同意或拒绝后代理继续。"
             },
             {
-              "q": "Can I regenerate a response?",
-              "a": "Hover the most recent assistant message and click the regenerate icon. The agent re-runs the last prompt with the same model and tools."
+              "q": "可以重新生成回答吗？",
+              "a": "把鼠标移到最近一条助手消息上，点击重新生成。代理会用相同的模型和工具再跑一次上一个问题。"
             }
           ]
         },
         {
           "id": "kb",
-          "title": "Knowledge bases",
+          "title": "知识库",
           "items": [
             {
-              "q": "What file formats are supported?",
-              "a": "PDF, DOCX, MD, TXT out of the box. With LlamaParse enabled, 130+ formats including PPT, XLSX, images and more."
+              "q": "支持哪些文件格式？",
+              "a": "默认可处理 PDF、DOCX、MD、TXT。启用 LlamaParse 后还可处理 PPT、XLSX、图片等 130 多种格式。"
             },
             {
-              "q": "How is search ranked?",
-              "a": "Cosine similarity over embeddings. Score thresholds and re-ranking can be configured per collection."
+              "q": "搜索结果如何排序？",
+              "a": "按嵌入向量的余弦相似度排序。每个集合可以配置分数阈值和重排序。"
             }
           ]
         },
         {
           "id": "billing",
-          "title": "Billing",
+          "title": "账单",
           "items": [
             {
-              "q": "Do unused credits roll over?",
-              "a": "Monthly subscription credits expire at the end of each billing cycle. Pay-as-you-go top-ups never expire."
+              "q": "没用完的额度会结转吗？",
+              "a": "订阅额度在每个计费周期结束时失效。按量充值的额度不会过期。"
             },
             {
-              "q": "How do seats work?",
-              "a": "Each plan includes a base seat count. Add seats from the billing portal — pro-rated and charged immediately."
+              "q": "席位如何计算？",
+              "a": "每个方案包含基础席位。可以在账单门户增加席位，按剩余时间比例立即计费。"
             }
           ]
         },
         {
           "id": "workspace",
-          "title": "Workspace",
+          "title": "工作区",
           "items": [
             {
-              "q": "How do I invite teammates?",
-              "a": "From the dashboard, click 'Invite team'. Enter emails — they'll get a magic link to join your workspace."
+              "q": "如何邀请同事？",
+              "a": "在工作台点击「邀请团队」，输入邮箱。对方会收到加入工作区的链接。"
             },
             {
-              "q": "Where do I generate an API key?",
-              "a": "Settings → API keys. Keys are revealed once on creation; store yours in a secret manager. Revoke anytime."
+              "q": "在哪里生成 API 密钥？",
+              "a": "设置 → API 密钥。密钥只在创建时显示一次，请放进密钥管理器。随时可以吊销。"
             }
           ]
         },
         {
           "id": "security",
-          "title": "Security",
+          "title": "安全",
           "items": [
             {
-              "q": "How is my data encrypted?",
-              "a": "TLS in transit, AES-256 at rest. Database backups encrypted with KMS-managed keys. See the Security page for details."
+              "q": "数据如何加密？",
+              "a": "传输使用 TLS，静态数据使用 AES-256。数据库备份由密钥管理服务加密。详见安全页面。"
             },
             {
-              "q": "Do you train on my data?",
-              "a": "No. Your prompts and uploaded documents are never used to train any model — ours or third-party."
+              "q": "会用我的数据训练吗？",
+              "a": "不会。你的提问和上传文档不会用于训练任何模型，包括我们的和第三方的。"
             }
           ]
         }
       ],
-      "stillStuckEyebrow": "Still stuck?",
-      "stillStuckTitle": "Talk to a real person.",
-      "stillStuckBody": "Email is the fastest way to get unstuck. We reply within 24 hours on weekdays.",
-      "stillStuckCta": "Contact support"
+      "stillStuckEyebrow": "还是解决不了？",
+      "stillStuckTitle": "和真人聊聊。",
+      "stillStuckBody": "发邮件是最快的办法。工作日我们会在 24 小时内回复。",
+      "stillStuckCta": "联系支持"
     },
     "changelog": {
-      "eyebrow": "Changelog",
-      "title": "What's new",
-      "description": "Releases, improvements, and fixes shipping in {appName}."
+      "eyebrow": "更新日志",
+      "title": "最近更新",
+      "description": "{appName} 的发布、改进和修复。"
     },
     "community": {
-      "eyebrow": "Community",
-      "title": "Builders ship faster together.",
-      "description": "A small, opinionated community of devs and founders shipping AI products on top of the template. Async, technical, low-noise.",
+      "eyebrow": "社区",
+      "title": "一起做会更快。",
+      "description": "一个不大的社区，成员用这套模板做 AI 产品。异步、技术向、少打扰。",
       "channels": [
         {
           "key": "discord",
           "title": "Discord",
-          "description": "Real-time async chat with other builders. Share what you're shipping, get unstuck.",
-          "cta": "Join the server",
-          "eyebrow": "Most active"
+          "description": "和其他构建者异步交流。分享你在做的东西，也可以求助。",
+          "cta": "加入服务器",
+          "eyebrow": "最活跃"
         },
         {
           "key": "github",
           "title": "GitHub",
-          "description": "Source code, issues, discussions. Star to bookmark, file an issue if you hit a bug.",
-          "cta": "View repository"
+          "description": "源代码、议题和讨论。可以加星标，遇到问题也可以提议题。",
+          "cta": "查看仓库"
         },
         {
           "key": "twitter",
           "title": "Twitter / X",
-          "description": "Build-in-public updates, release notes, and the occasional technical thread.",
-          "cta": "Follow"
+          "description": "公开构建的更新、发布说明，以及偶尔的技术讨论。",
+          "cta": "关注"
         },
         {
           "key": "youtube",
-          "title": "Office hours",
-          "description": "Weekly office-hours stream — we walk through real builds and answer questions.",
-          "cta": "Watch on YouTube"
+          "title": "办公时间答疑",
+          "description": "每周直播：过一遍真实构建，并回答问题。",
+          "cta": "在 YouTube 上观看"
         }
       ],
-      "guidelinesTitle": "Guidelines",
-      "guidelinesIntro": "We keep the bar high but the rules short. Treat each other well, post in the right place, don't spam.",
+      "guidelinesTitle": "社区准则",
+      "guidelinesIntro": "标准清楚，规则很短。彼此尊重，发到合适的地方，不要刷屏。",
       "guidelines": [
         {
-          "title": "Be helpful",
-          "description": "Answer questions when you can. Even pointing someone to the right doc page is meaningful."
+          "title": "尽量帮忙",
+          "description": "能回答就回答。哪怕只是指出对应的文档页也有用。"
         },
         {
-          "title": "Be specific",
-          "description": "Sharing what you tried beats sharing what you want. Logs, code, screenshots — concrete beats abstract."
+          "title": "说具体一点",
+          "description": "说明你试过什么，比只说你想要什么更有用。日志、代码和截图都比抽象描述好。"
         },
         {
-          "title": "Share wins",
-          "description": "Shipped something? Tell us. We boost cool launches in newsletter and on social."
+          "title": "分享进展",
+          "description": "做出东西了就告诉我们。不错的发布我们会在通讯和社交渠道提到。"
         },
         {
-          "title": "No selling",
-          "description": "Don't DM-spam to pitch. Don't post your unrelated startup in the help channels. We mute, we don't ban — usually."
+          "title": "不要推销",
+          "description": "不要用私信推销，也不要在求助频道发无关的创业广告。通常我们会静音，而不是封禁。"
         }
       ]
     },
     "security": {
-      "eyebrow": "Security",
-      "title": "We treat your data like ours.",
-      "description": "Practical, no-nonsense security posture. We default to the boring choices, document what we do, and patch fast.",
+      "eyebrow": "安全",
+      "title": "我们像对待自己的数据一样对待你的数据。",
+      "description": "安全做法务实：默认用稳妥的选择，把做法写清楚，并尽快打补丁。",
       "pillars": [
         {
           "iconKey": "lock",
-          "title": "Encryption everywhere",
-          "description": "TLS 1.2+ in transit, AES-256 at rest. Encrypted backups with KMS-managed keys, rotated quarterly."
+          "title": "处处加密",
+          "description": "传输使用 TLS 1.2 及以上，静态数据使用 AES-256。备份由密钥管理服务加密，每季度轮换。"
         },
         {
           "iconKey": "key",
-          "title": "Strong auth, by default",
-          "description": "Bcrypt password hashing, JWT access + refresh tokens, optional OAuth providers, API keys constant-time-compared."
+          "title": "默认就是较强的认证",
+          "description": "密码使用 bcrypt，访问令牌和刷新令牌使用 JWT，可选 OAuth，API 密钥用常数时间比较。"
         },
         {
           "iconKey": "userCheck",
-          "title": "Least-privilege access",
-          "description": "Role-based access control inside the app, scoped database roles in production, audit-logged admin actions."
+          "title": "最小权限",
+          "description": "应用内按角色授权，生产数据库使用受限角色，管理操作写入审计日志。"
         },
         {
           "iconKey": "database",
-          "title": "Tenant isolation",
-          "description": "Per-organization data partitioning. Cross-tenant queries are guarded at the repository layer, never trusted at the API."
+          "title": "租户隔离",
+          "description": "按组织划分数据。跨租户查询在仓库层拦截，不把这件事情交给 API 自行判断。"
         },
         {
           "iconKey": "eye",
-          "title": "We don't train on your data",
-          "description": "Prompts, documents, and conversations are never used to train any model. Period."
+          "title": "不用你的数据训练",
+          "description": "提问、文档和对话不会用于训练任何模型。"
         },
         {
           "iconKey": "shield",
-          "title": "Vulnerability response",
-          "description": "Patches for CVEs in dependencies merged within 72 hours. Coordinated disclosure for issues reported by researchers."
+          "title": "漏洞响应",
+          "description": "依赖中的 CVE 会在 72 小时内合并补丁。研究者报告的问题按协调披露处理。"
         }
       ],
-      "checklistTitle": "What we do, plainly",
+      "checklistTitle": "我们具体做了什么",
       "checklist": [
-        "TLS 1.2+ on all traffic; HSTS preload",
-        "AES-256 encryption at rest for database and object storage",
-        "JWT short-lived access tokens (15 min) + httpOnly refresh tokens",
-        "API keys hashed in database; never logged or echoed",
-        "Per-org row-level scoping at the repository layer",
-        "Stripe handles all card data — we never see PAN/CVV",
-        "Daily automated backups, 30-day retention",
-        "Incident postmortems published for any user-facing incident"
+        "全部流量使用 TLS 1.2 及以上，并预加载 HSTS",
+        "数据库和对象存储的静态数据使用 AES-256",
+        "短期 JWT 访问令牌（15 分钟）和 httpOnly 刷新令牌",
+        "API 密钥以哈希形式存放，不会写入日志或回显",
+        "在仓库层按组织做行级范围限制",
+        "银行卡数据由 Stripe 处理，我们看不到卡号和 CVV",
+        "每天自动备份，保留 30 天",
+        "影响用户的故障会公开复盘"
       ],
-      "vulnTitle": "Reporting a vulnerability",
-      "vulnBody": "Found something? We want to know. Email {email} with steps to reproduce. We'll acknowledge within 48 hours and credit researchers who follow coordinated disclosure.",
-      "vulnContactCta": "Contact us"
+      "vulnTitle": "报告漏洞",
+      "vulnBody": "发现问题请告诉我们。把复现步骤发到 {email}。我们会在 48 小时内确认，并致谢遵循协调披露的研究者。",
+      "vulnContactCta": "联系我们"
     },
     "blog": {
-      "eyebrow": "Blog",
-      "title": "Notes from the workshop.",
-      "description": "Engineering deep-dives, product decisions, and the occasional rant. Posts every couple of weeks, no marketing fluff.",
-      "featured": "Featured",
-      "noPostsTitle": "No posts yet",
-      "noPostsDesc": "Drop the first MDX into content/blog and rebuild — the index renders automatically.",
-      "endOfPost": "end of post"
+      "eyebrow": "博客",
+      "title": "工作笔记。",
+      "description": "工程细节、产品决策，偶尔也有牢骚。大约每两周一篇，没有营销套话。",
+      "featured": "精选",
+      "noPostsTitle": "还没有文章",
+      "noPostsDesc": "把第一篇 MDX 放到 content/blog 并重新构建，目录会自动出现。",
+      "endOfPost": "正文结束"
     },
     "landing": {
-      "metaDescription": "An AI assistant that knows your team's work. Plug in your docs, your tools, and your data — get answers grounded in everything your team has ever shipped.",
+      "metaDescription": "一个了解团队工作的 AI 助手。接上文档、工具和数据，回答会基于你们已经积累的材料。",
       "hero": {
-        "eyebrow": "Meet your team's AI co-worker",
-        "titlePre": "AI that",
-        "titleHighlight": "knows",
-        "titleEm": "your work.",
-        "description": "Plug in your docs, your tools, and your data. Ask anything — get answers grounded in everything your team has ever shipped.",
-        "ctaPrimary": "Start free",
-        "ctaSecondary": "Book a demo",
-        "stat_teams": "Teams using",
-        "stat_speed": "Faster answers",
-        "stat_uptime": "Always on",
-        "ratingLabel": "rated 4.9/5 by 1,200+ teams",
-        "trustNote": "No credit card required · Cancel anytime"
+        "eyebrow": "认识团队的 AI 同事",
+        "titlePre": "这样的 AI",
+        "titleHighlight": "了解",
+        "titleEm": "你的工作。",
+        "description": "接上文档、工具和数据。尽管提问，回答会基于你们已经积累的材料。",
+        "ctaPrimary": "免费开始",
+        "ctaSecondary": "预约演示",
+        "stat_teams": "正在使用的团队",
+        "stat_speed": "更快的回答",
+        "stat_uptime": "持续可用",
+        "ratingLabel": "1200 多个团队评分 4.9/5",
+        "trustNote": "不需要银行卡 · 可随时取消"
       },
       "social": {
-        "title": "Trusted by teams across industries"
+        "title": "来自不同行业的团队在使用"
       },
       "how": {
-        "eyebrow": "How it works",
-        "title": "Three steps to a smarter team"
+        "eyebrow": "如何工作",
+        "title": "三步让团队问得更明白"
       },
       "features": {
-        "eyebrow": "Features",
-        "title": "Built-in features that ship today",
-        "subtitle": "The boring infrastructure parts you'd otherwise spend a quarter wiring up."
+        "eyebrow": "功能",
+        "title": "现在就可用的内置功能",
+        "subtitle": "否则可能要花一个季度去接的那些基础设施。"
       },
       "data": {
-        "eyebrow": "How retrieval works",
-        "title": "Your sources, ranked + cited"
+        "eyebrow": "检索如何工作",
+        "title": "来源会排序并标注引用"
       },
       "testimonials": {
-        "eyebrow": "Loved by teams",
-        "titlePre": "Teams that ship faster",
-        "titleEm": "with us."
+        "eyebrow": "团队在用",
+        "titlePre": "交付更快的团队",
+        "titleEm": "和我们一起。"
       },
       "pricing": {
-        "eyebrow": "Pricing",
-        "titlePre": "Pay only for what",
-        "titleEm": "your team needs.",
-        "subtitle": "Drag the slider — your plan, your price, in real time.",
+        "eyebrow": "价格",
+        "titlePre": "只为需要的部分付费",
+        "titleEm": "你的团队需要的那些。",
+        "subtitle": "拖动滑块，实时看到方案和价格。",
         "teaser": {
-          "seats": "Team size",
-          "seatsUnit": "users",
-          "perMonth": "/mo",
-          "seeFull": "See full comparison →",
-          "custom": "Let's talk",
-          "billedMonthly": "billed monthly · cancel anytime",
-          "perSeatUnit": "/ user / month"
+          "seats": "团队规模",
+          "seatsUnit": "用户",
+          "perMonth": "/月",
+          "seeFull": "查看完整对比 →",
+          "custom": "聊聊",
+          "billedMonthly": "按月计费 · 可随时取消",
+          "perSeatUnit": "/ 用户 / 月"
         }
       },
       "faq": {
-        "eyebrow": "FAQ",
-        "title": "Frequently asked.",
+        "eyebrow": "常见问题",
+        "title": "常见问题。",
         "items": [
           {
-            "q": "What does {appName} actually do?",
-            "a": "It's an AI assistant that lives on top of your team's documents, conversations, and tools. Ask it questions in natural language; get answers grounded in your own data, with sources cited."
+            "q": "{appName} 实际上做什么？",
+            "a": "它是放在团队文档、对话和工具之上的 AI 助手。用自然语言提问，回答基于你自己的数据，并附上来源。"
           },
           {
-            "q": "Where does my data live?",
-            "a": "Your data stays in your workspace. We never train on your content, and we encrypt everything at rest and in transit. Bring your own keys if you need extra control."
+            "q": "我的数据放在哪里？",
+            "a": "数据留在你的工作区。我们不用你的内容训练，传输和静态数据都会加密。需要更强控制时可以使用自己的密钥。"
           },
           {
-            "q": "Which tools can I connect?",
-            "a": "Out of the box: Google Drive, Notion, Slack, GitHub, Confluence, and any S3-compatible bucket. More integrations ship every month, and you can always pipe data in via the public API."
+            "q": "可以连接哪些工具？",
+            "a": "默认可接 Google 云端硬盘、Notion、Slack、GitHub、Confluence，以及兼容 S3 的存储。也可以通过公开 API 导入数据。"
           },
           {
-            "q": "Can I cancel anytime?",
-            "a": "Yes — every paid plan is month-to-month and you can cancel from the billing dashboard. Your account stays active until the end of the period you've already paid for."
+            "q": "可以随时取消吗？",
+            "a": "可以。付费方案按月计费，可在账单页取消。账号会保持到当前已付周期结束。"
           },
           {
-            "q": "Do you offer SSO and audit logs?",
-            "a": "SSO (Google, Okta, Microsoft Entra) and audit logs come with the Business plan. SCIM provisioning and DLP controls are available on Enterprise — get in touch."
+            "q": "有单点登录和审计日志吗？",
+            "a": "商业版包含 SSO（Google、Okta、Microsoft Entra）和审计日志。企业版还有 SCIM 开通和数据防泄漏，可以联系我们。"
           },
           {
-            "q": "Is there an API?",
-            "a": "Yes. Every feature in the dashboard is also available over a JSON API. Stream chat responses, ingest documents, manage users, subscribe to events — see the developer docs."
+            "q": "有 API 吗？",
+            "a": "有。工作台里的能力也可以通过 JSON API 使用：流式对话、导入文档、管理用户、订阅事件。详见开发文档。"
           }
         ]
       },
       "finalCta": {
         "statValue": "12,840",
-        "statLabel": "Questions answered this week",
-        "titlePre": "Your team's next answer is",
-        "titleEm": "one ask away.",
-        "description": "Free 14-day trial. No credit card. Cancel anytime.",
-        "primary": "Start free",
-        "secondary": "See pricing"
+        "statLabel": "本周回答的问题",
+        "titlePre": "团队的下一个答案",
+        "titleEm": "再问一次就到。",
+        "description": "14 天免费试用。不需要银行卡。可随时取消。",
+        "primary": "免费开始",
+        "secondary": "查看价格"
       }
     },
     "pricing": {
-      "eyebrow": "Pricing",
-      "title": "Simple, transparent pricing",
-      "description": "Start free. Upgrade when you're ready — every plan includes a 14-day trial.",
-      "monthly": "Monthly",
-      "annual": "Annual",
+      "eyebrow": "价格",
+      "title": "简单透明的价格",
+      "description": "先免费使用，准备好再升级。每个方案都包含 14 天试用。",
+      "monthly": "按月",
+      "annual": "按年",
       "savePill": "−20%",
-      "startTrial": "Start free trial",
-      "mostPopular": "Most popular",
-      "demoBanner": "Showing template plans — connect Stripe to see your real catalog.",
-      "loved": "Loved by builders",
-      "lovedTitle": "Teams shipping with us",
-      "faqTitle": "Pricing questions, answered",
-      "perMonth": "/ month",
-      "perYear": "/ year",
-      "trialBadge": "{days}-day free trial",
+      "startTrial": "开始免费试用",
+      "mostPopular": "最常选择",
+      "demoBanner": "当前显示的是模板方案。接上 Stripe 后会显示真实目录。",
+      "loved": "构建者在用",
+      "lovedTitle": "和我们一起交付的团队",
+      "faqTitle": "关于价格的问题",
+      "perMonth": "/ 月",
+      "perYear": "/ 年",
+      "trialBadge": "{days} 天免费试用",
       "faqs": [
         {
-          "q": "Can I change plans later?",
-          "a": "Yes — upgrade, downgrade, or cancel at any time from your billing portal. Changes pro-rate automatically."
+          "q": "以后可以改方案吗？",
+          "a": "可以。随时在账单门户升级、降级或取消，费用按剩余时间自动折算。"
         },
         {
-          "q": "Do unused credits roll over?",
-          "a": "Unused monthly credits expire at the end of each billing cycle. Top-up credit packs you purchase separately never expire."
+          "q": "没用完的额度会结转吗？",
+          "a": "未使用的月度额度在计费周期结束时失效。单独购买的充值包不会过期。"
         },
         {
-          "q": "What payment methods do you accept?",
-          "a": "All major credit and debit cards via Stripe, plus ACH and SEPA on annual plans. Enterprise can pay via invoice."
+          "q": "接受哪些支付方式？",
+          "a": "可通过 Stripe 使用主流信用卡和借记卡，年付还支持 ACH 和 SEPA。企业客户可以走发票。"
         },
         {
-          "q": "Is there a free trial?",
-          "a": "Yes. Every paid plan comes with a 14-day free trial — no credit card required to start."
+          "q": "有免费试用吗？",
+          "a": "有。每个付费方案包含 14 天免费试用，开始时不需要银行卡。"
         },
         {
-          "q": "Can I self-host?",
-          "a": "Yes. The template is open-source. Self-host on your own infra, or pay us to manage it."
+          "q": "可以自己部署吗？",
+          "a": "可以。模板是开源的。可以部署在自己的环境里，也可以付费让我们代为运维。"
         },
         {
-          "q": "Do you offer discounts for annual billing?",
-          "a": "Annual plans get 2 months free (~17% saving). Toggle the billing switch above to see annual pricing."
+          "q": "年付有优惠吗？",
+          "a": "年付相当于免两个月（大约省 17%）。用上面的开关可以查看年付价格。"
         }
       ]
     }
