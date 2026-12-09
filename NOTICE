@@ -1,0 +1,14 @@
+KnowPilot
+Copyright (c) 2026 Huai An Xie
+
+This project is derived from vstorm-co/full-stack-ai-agent-template
+version 0.2.24 (https://github.com/vstorm-co/full-stack-ai-agent-template),
+which is licensed under the MIT License:
+
+    Copyright (c) 2025 Vstorm
+
+The original MIT copyright line is preserved in LICENSE. KnowPilot does not
+use upstream logos or trademarks as its own branding.
+
+Security fixes GHSA-jrqg-57x3-wh29, GHSA-7rgw-jvf3-92vp, and GHSA-7r79-qjfv-2x4j
+were included upstream in 0.2.23. This tree was generated from 0.2.24.
