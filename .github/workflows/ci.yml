@@ -150,12 +150,9 @@ jobs:
       - name: Install dependencies
         run: uv sync --directory backend --dev
 
-      - name: Install pip-audit
-        run: uv pip install pip-audit
-
-      - name: Run pip-audit
-        run: uv run pip-audit --require-hashes=false --progress-spinner=off
+      - name: Audit Python dependencies
         working-directory: backend
+        run: uv run --with pip-audit pip-audit --progress-spinner=off
 
   docker:
     runs-on: ubuntu-latest

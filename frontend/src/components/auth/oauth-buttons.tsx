@@ -2,7 +2,7 @@
 
 import { BACKEND_URL } from "@/lib/constants";
 
-import { BrandIcon } from "@/components/marketing/brand-icon";
+import { BrandIcon } from "@/components/icons/brand-icon";
 
 type Provider = "google" | "github" | "microsoft";
 

@@ -15,7 +15,7 @@
 
 本仓库由 [vstorm-co/full-stack-ai-agent-template](https://github.com/vstorm-co/full-stack-ai-agent-template) **v0.2.24** 生成具体项目后再改造，不是 cookiecutter 模板本身。上游 MIT 版权保留在 `LICENSE`，说明见 `NOTICE`。KnowPilot 不使用上游标志作为自己的品牌。上游在 0.2.23 修复了 GHSA-jrqg-57x3-wh29、GHSA-7rgw-jvf3-92vp、GHSA-7r79-qjfv-2x4j。
 
-已去掉计费（Stripe）、营销落地页、Telegram / Slack。缓存使用 Valkey（Redis 协议兼容）。
+已去掉计费、定价页、营销站、组织/团队，以及 Telegram / Slack。知识库存在 `knowledge_bases` 表（迁移 `0028`），向量在 pgvector。缓存使用 Valkey（Redis 协议兼容）。
 
 ## 架构
 

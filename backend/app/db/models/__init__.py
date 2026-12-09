@@ -7,6 +7,7 @@ from app.db.models.conversation import Conversation, Message, ToolCall
 from app.db.models.chat_file import ChatFile
 from app.db.models.message_rating import MessageRating
 from app.db.models.rag_document import RAGDocument
+from app.db.models.knowledge_base import KnowledgeBase
 from app.db.models.sync_log import SyncLog
 from app.db.models.sync_source import SyncSource
 from app.db.models.conversation_share import ConversationShare
@@ -21,6 +22,7 @@ __all__ = [
     "ChatFile",
     "MessageRating",
     "RAGDocument",
+    "KnowledgeBase",
     "SyncLog",
     "SyncSource",
     "ConversationShare",

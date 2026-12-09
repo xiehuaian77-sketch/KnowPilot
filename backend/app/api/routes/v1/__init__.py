@@ -15,6 +15,7 @@ from app.api.routes.v1 import files
 from app.api.routes.v1 import me_slash_commands
 from app.api.routes.v1 import admin_stats
 from app.api.routes.v1 import admin_model_config
+from app.api.routes.v1 import knowledge_bases
 
 v1_router = APIRouter()
 
@@ -33,6 +34,9 @@ v1_router.include_router(public_demos.router, prefix="/demos", tags=["demos"])
 v1_router.include_router(agent.router, tags=["agent"])
 
 v1_router.include_router(rag.router, prefix="/rag", tags=["rag"])
+v1_router.include_router(
+    knowledge_bases.router, prefix="/knowledge-bases", tags=["knowledge-bases"]
+)
 
 v1_router.include_router(files.router, tags=["files"])
 

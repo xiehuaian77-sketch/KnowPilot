@@ -225,23 +225,7 @@ export function RegisterForm() {
           )}
         </Button>
 
-        <p className="text-foreground/50 text-center text-xs">
-          By creating an account, you agree to our{" "}
-          <Link
-            href={ROUTES.LEGAL_TERMS}
-            className="text-foreground/70 hover:text-foreground underline-offset-4 hover:underline"
-          >
-            Terms
-          </Link>{" "}
-          and{" "}
-          <Link
-            href={ROUTES.LEGAL_PRIVACY}
-            className="text-foreground/70 hover:text-foreground underline-offset-4 hover:underline"
-          >
-            Privacy Policy
-          </Link>
-          .
-        </p>
+        <p className="text-foreground/50 text-center text-xs">创建账号后即可上传文档并开始提问。</p>
       </form>
 
       <OAuthBlock label={t("orSignUpWith")} variant="signup" />

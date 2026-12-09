@@ -14,7 +14,6 @@ import { ActiveSessions } from "@/components/dashboard/active-sessions";
 import { OnboardingBanner } from "@/components/dashboard/onboarding-banner";
 import { PageHeader } from "@/components/dashboard/page-header";
 import { QuickActions } from "@/components/dashboard/quick-actions";
-import { RecentActivity } from "@/components/dashboard/recent-activity";
 import { StatCard } from "@/components/dashboard/stat-card";
 import { Button } from "@/components/ui";
 import { useAuth } from "@/hooks";
@@ -136,12 +135,6 @@ export default function DashboardPage() {
         />
       </div>
 
-      <div className="grid gap-4 lg:grid-cols-[1.4fr_1fr]">
-        <RecentActivity />
-      </div>
-
-      <div className="grid gap-4 lg:grid-cols-2">
-      </div>
       <ActiveSessions />
 
       <QuickActions />

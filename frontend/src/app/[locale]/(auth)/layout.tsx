@@ -5,8 +5,8 @@ import { APP_NAME, ROUTES } from "@/lib/constants";
 
 const HIGHLIGHTS = [
   "Streaming chat with tool calls",
-  "Knowledge base over your docs",
-  "Stripe billing & teams in a click",
+  "Knowledge bases over your documents",
+  "Answers that cite the source",
 ];
 
 export default function AuthLayout({ children }: { children: React.ReactNode }) {
@@ -43,17 +43,16 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
           <div className="relative z-10">
             <span className="eyebrow-badge inline-flex items-center gap-2">
               <Sparkles className="h-3 w-3" aria-hidden />
-              An AI assistant that knows your team&apos;s work
+              向你的文档提问，并看到出处
             </span>
           </div>
 
           <div className="relative z-10 max-w-[28rem]">
             <h2 className="text-display-lg text-foreground [&_em]:font-accent mb-6 leading-[1.05] [&_em]:font-normal [&_em]:italic">
-              Ship the AI feature <em>your team</em> actually wants.
+              知识库问答，<em>带来源</em>。
             </h2>
             <p className="text-foreground/65 max-w-md text-base leading-relaxed">
-              Auth, billing, vector search, agents — already wired. You ship the product, not the
-              plumbing.
+              上传文档，用代理检索，回答会标出引用。
             </p>
 
             <ul className="mt-10 space-y-3">

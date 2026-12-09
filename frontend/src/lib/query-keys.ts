@@ -10,24 +10,6 @@ export const qk = {
     me: () => ["auth", "me"] as const,
   },
   health: () => ["health"] as const,
-  organizations: {
-    all: () => ["organizations"] as const,
-    list: () => ["organizations", "list"] as const,
-    members: (orgId: string) => ["organizations", orgId, "members"] as const,
-  },
-  invitations: {
-    all: () => ["invitations"] as const,
-    list: (orgId: string) => ["invitations", orgId] as const,
-  },
-  billing: {
-    all: () => ["billing"] as const,
-    credits: () => ["billing", "credits"] as const,
-    creditsTransactions: () => ["billing", "credits", "transactions"] as const,
-    subscription: () => ["billing", "subscription"] as const,
-    invoices: () => ["billing", "invoices"] as const,
-    paymentMethods: () => ["billing", "payment-methods"] as const,
-    usageTimeline: (days: number) => ["billing", "usage", "timeline", days] as const,
-  },
   conversations: {
     all: () => ["conversations"] as const,
     list: () => ["conversations", "list"] as const,

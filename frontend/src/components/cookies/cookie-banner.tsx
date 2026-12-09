@@ -1,11 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { Cookie, X } from "lucide-react";
-
-import { ROUTES } from "@/lib/constants";
 
 const STORAGE_KEY = "cookie.consent";
 
@@ -35,7 +32,7 @@ function writeConsent(consent: CookieConsent) {
 }
 
 export function CookieBanner() {
-  const t = useTranslations("marketing.cookies");
+  const t = useTranslations("cookies");
   const tc = useTranslations("common");
   const [show, setShow] = useState(false);
   const [showPrefs, setShowPrefs] = useState(false);
@@ -108,15 +105,7 @@ export function CookieBanner() {
             >
               {t("title")}
             </p>
-            <p className="text-foreground/65 mt-1 text-xs leading-relaxed">
-              {t("description")}{" "}
-              <Link
-                href={ROUTES.LEGAL_COOKIES}
-                className="text-foreground underline-offset-4 hover:underline"
-              >
-                {t("policyLink")}
-              </Link>
-            </p>
+            <p className="text-foreground/65 mt-1 text-xs leading-relaxed">{t("description")}</p>
           </div>
           <button
             type="button"

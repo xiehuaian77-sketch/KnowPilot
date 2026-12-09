@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { ArrowRight, FileText, FolderOpen, HardDrive, Upload } from "lucide-react";
 import { toast } from "sonner";
 
-import { BrandIcon } from "@/components/marketing/brand-icon";
+import { BrandIcon } from "@/components/icons/brand-icon";
 import { Button } from "@/components/ui";
 import { cn } from "@/lib/utils";
 

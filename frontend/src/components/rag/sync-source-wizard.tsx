@@ -19,7 +19,7 @@ import {
   Switch,
   Textarea,
 } from "@/components/ui";
-import { BrandIcon } from "@/components/marketing/brand-icon";
+import { BrandIcon } from "@/components/icons/brand-icon";
 import type { ConnectorInfo, SyncSourceCreate, SyncSourceRead } from "@/lib/rag-api";
 import { cn } from "@/lib/utils";
 

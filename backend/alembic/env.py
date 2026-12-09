@@ -18,6 +18,7 @@ from app.db.models.message_rating import MessageRating  # noqa: F401
 from app.db.models.session import Session  # noqa: F401
 from app.db.models.chat_file import ChatFile  # noqa: F401
 from app.db.models.rag_document import RAGDocument  # noqa: F401
+from app.db.models.knowledge_base import KnowledgeBase  # noqa: F401
 from app.db.models.sync_log import SyncLog  # noqa: F401
 from app.db.models.sync_source import SyncSource  # noqa: F401
 

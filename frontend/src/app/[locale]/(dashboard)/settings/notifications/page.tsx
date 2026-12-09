@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { CreditCard, MessageSquare, Sparkles, Users } from "lucide-react";
+import { MessageSquare, Sparkles } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { toast } from "sonner";
 
@@ -18,20 +18,6 @@ interface NotificationCategory {
 }
 
 const CATEGORIES: NotificationCategory[] = [
-  {
-    key: "billing",
-    label: "Billing",
-    description: "Subscription renewals, payment failures, low credit warnings.",
-    icon: CreditCard,
-    defaults: { email: true, inApp: true },
-  },
-  {
-    key: "members",
-    label: "Team activity",
-    description: "Invitations accepted, members joining or leaving your workspace.",
-    icon: Users,
-    defaults: { email: true, inApp: true },
-  },
   {
     key: "security",
     label: "Security alerts",

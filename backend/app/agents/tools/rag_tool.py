@@ -52,6 +52,22 @@ def _format_results(results: list[Any]) -> str:
     )
 
 
+async def _knowledge_base_collections() -> list[str]:
+    """Collection names for every persistent knowledge base. Empty when the table is absent."""
+    try:
+        from sqlalchemy import select
+
+        from app.db.models.knowledge_base import KnowledgeBase
+        from app.db.session import async_session_maker
+
+        async with async_session_maker() as session:
+            result = await session.execute(select(KnowledgeBase.collection_name))
+            return list(result.scalars().all())
+    except Exception:
+        logger.debug("knowledge base lookup skipped", exc_info=True)
+        return []
+
+
 async def search_knowledge_base(
     query: str,
     collection: str | None = None,
@@ -70,6 +86,12 @@ async def search_knowledge_base(
 
     default_collection = settings.rag.collection_name
     target_collection = collection or default_collection
+    if not collection and not collections:
+        kb_collections = await _knowledge_base_collections()
+        if len(kb_collections) == 1:
+            target_collection = kb_collections[0]
+        elif len(kb_collections) > 1:
+            collections = kb_collections
 
     if collections and len(collections) > 1:
         results = await service.retrieve_multi(
